@@ -4,4 +4,8 @@ public class Greeter {
     public String greet(String name) {
         return "Good day, " + name;
     }
+
+    public String hello() {
+        return "Hello World";
+    }
 }
